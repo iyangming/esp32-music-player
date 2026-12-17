@@ -1,0 +1,141 @@
+{
+  "name": "MusicPlayer",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-16 19:07:32",
+  "updated_at": "2026-12-16 19:07:32",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "ESP32 便携音乐播放器（USB-C 充电、CH340C 串口、W25Q128 外部 Flash、TF 卡、SPI TFT 接口、I2S 功放）",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "416d6c4293f6d09b",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "23a569c95cad1884": {
+        "uuid": "23a569c95cad1884",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "623cd58be2bb7474": {
+        "uuid": "623cd58be2bb7474",
+        "name": "Schematic1_1",
+        "board": "23a569c95cad1884",
+        "source": "",
+        "version": "1797429210167",
+        "updateTime": 1797429210167
+      }
+    },
+    "sheets": {
+      "228b157bb82fb6c7": {
+        "uuid": "228b157bb82fb6c7",
+        "title": "P10",
+        "schematic_uuid": "623cd58be2bb7474",
+        "zIndex": 8,
+        "source": "",
+        "version": "1797429208876",
+        "updateTime": 1797429208876
+      },
+      "02cefb01e80760a1": {
+        "uuid": "02cefb01e80760a1",
+        "title": "P11",
+        "schematic_uuid": "623cd58be2bb7474",
+        "zIndex": 16,
+        "source": "",
+        "version": "1797429209527",
+        "updateTime": 1797429209527
+      },
+      "c536e7f8d6cfd0da": {
+        "uuid": "c536e7f8d6cfd0da",
+        "title": "P12",
+        "schematic_uuid": "623cd58be2bb7474",
+        "zIndex": 32,
+        "source": "",
+        "version": "1797429210167",
+        "updateTime": 1797429210167
+      },
+      "8ff80961b20be62f": {
+        "uuid": "8ff80961b20be62f",
+        "title": "P4",
+        "schematic_uuid": "623cd58be2bb7474",
+        "zIndex": 4,
+        "source": "",
+        "version": "1797429208236",
+        "updateTime": 1797429208236
+      },
+      "378d6fe671762ebd": {
+        "uuid": "378d6fe671762ebd",
+        "title": "P8",
+        "schematic_uuid": "623cd58be2bb7474",
+        "zIndex": 2,
+        "source": "",
+        "version": "1797429207592",
+        "updateTime": 1797429207592
+      },
+      "578aad0f02e57d71": {
+        "uuid": "578aad0f02e57d71",
+        "title": "P13",
+        "schematic_uuid": "623cd58be2bb7474",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797429206950",
+        "updateTime": 1797429206950
+      }
+    },
+    "pcbs": {
+      "73eabff423c381ef": {
+        "uuid": "73eabff423c381ef",
+        "title": "PCB1",
+        "board": "23a569c95cad1884",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797429791691",
+        "updateTime": 1797429791691
+      }
+    },
+    "panels": {
+      "e81ee4980989d763": {
+        "uuid": "e81ee4980989d763",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "416d6c4293f6d09b",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

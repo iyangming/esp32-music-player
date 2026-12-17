@@ -1,0 +1,18 @@
+# 二进制/文本均按原始字节保存，避免 EasyEDA 工程文件行尾被改写
+* -text
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+*.bak
+~$*
+
+# 嘉立创 EDA 本地备份 / 缓存
+*.eprj.bak
+*.esch2.bak
+*.epcb2.bak
+.history/
+backup/
